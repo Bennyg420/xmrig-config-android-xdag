@@ -1,2 +1,1 @@
-# xmrig-config-android-xdag
-xdag Jason
+-o stratum+ssl://equal.xdagminer.com:13003 -u L71cSh5PXFUmNcVehjXP4gLrKGqBHFNeQ --tls -k
